@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Browser/Status Bar Color for Full-screen Effect -->
+    <meta name="theme-color" content="#1e40af" />
+    <meta name="msapplication-navbutton-color" content="#1e40af" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>RoomLogic - Hospitality Solutions | Hotel Website & Software Development</title>
+    <meta name="description" content="RoomLogic specializes in creating custom websites and software solutions for hotels, resorts, and hospitality businesses. Transform your digital presence today." />
+    <meta name="keywords" content="hotel website development, hospitality software, hotel management system, booking engine, Delhi" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://roomlogic.in/" />
+    <meta property="og:title" content="RoomLogic - Smart Digital Solutions for Hotels" />
+    <meta property="og:description" content="Transform your hotel's digital presence with custom websites and software solutions designed for the hospitality industry." />
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://roomlogic.in/" />
+    <meta property="twitter:title" content="RoomLogic - Smart Digital Solutions for Hotels" />
+    <meta property="twitter:description" content="Transform your hotel's digital presence with custom websites and software solutions designed for the hospitality industry." />
+    
+    <style>
+      /* Smooth scrolling for the entire page */
+      html {
+        scroll-behavior: smooth;
+      }
+      
+      /* Loading spinner styles */
+      .loading-spinner {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(135deg, #1e40af, #0d9488);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 9999;
+      }
+      
+      .spinner {
+        width: 60px;
+        height: 60px;
+        border: 4px solid rgba(255, 255, 255, 0.3);
+        border-top: 4px solid white;
+        border-radius: 50%;
+        animation: spin 1s linear infinite;
+      }
+      
+      @keyframes spin {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      
+      /* Hide scrollbar during loading */
+      body.loading {
+        overflow: hidden;
+      }
+    </style>
+    <script type="module" crossorigin src="/temp5/assets/index-DJA2_d9y.js"></script>
+    <link rel="stylesheet" crossorigin href="/temp5/assets/index-CyUTXbWm.css">
+  </head>
+  <body>
+    <!-- Loading Spinner -->
+    <div id="loading-spinner" class="loading-spinner">
+      <div class="spinner"></div>
+    </div>
+    
+    <div id="root"></div>
+    
+    <script>
+      // Hide loading spinner when page loads
+      window.addEventListener('load', function() {
+        const spinner = document.getElementById('loading-spinner');
+        const body = document.body;
+        
+        setTimeout(() => {
+          spinner.style.opacity = '0';
+          body.classList.remove('loading');
+          setTimeout(() => {
+            spinner.remove();
+          }, 300);
+        }, 1000);
+      });
+      
+      // Add loading class initially
+      document.body.classList.add('loading');
+    </script>
+  </body>
+</html>
